@@ -35,14 +35,14 @@ export default function GeneratorHeader({
               <div className="flex items-center">
                 <Link href="/">
                   <Image
-                    src="/images/logo-black.svg"
+                    src="/aistarterkit/images/logo-black.svg"
                     className="block dark:hidden"
                     width={180}
                     height={30}
                     alt="AiStarterKit Logo"
                   />
                   <Image
-                    src="/images/logo-white.svg"
+                    src="/aistarterkit/images/logo-white.svg"
                     className="hidden dark:block"
                     width={180}
                     height={30}

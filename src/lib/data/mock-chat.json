@@ -1,0 +1,8 @@
+{
+  "responses": [
+    "Hello! I am a static demo of the AI Starter Kit.",
+    "I can't process real AI requests because this is a static export, but I can show you the UI!",
+    "Feel free to explore the different sections of the dashboard.",
+    "This boilerplate is built with Next.js and Tailwind CSS."
+  ]
+}

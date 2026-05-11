@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  output: "export",
+  trailingSlash: true,
+  basePath: "/aistarterkit",
+  assetPrefix: "/aistarterkit",
   images: {
     remotePatterns: [
       {
@@ -10,6 +14,7 @@ const nextConfig: NextConfig = {
         hostname: "lh3.googleusercontent.com",
       },
     ],
+    unoptimized: true,
   },
 };
 
