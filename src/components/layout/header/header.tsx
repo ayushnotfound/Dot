@@ -23,7 +23,7 @@ export default function Header() {
           <div className="flex items-center">
             <Link href="/" className="flex items-end gap-2">
               <Image
-                src="/images/logo-black.svg"
+                src="/aistarterkit/images/logo-black.svg"
                 className="block dark:hidden"
                 alt="AiStarterKit Logo"
                 width={180}
@@ -31,16 +31,13 @@ export default function Header() {
               />
 
               <Image
-                src="/images/logo-white.svg"
+                src="/aistarterkit/images/logo-white.svg"
                 className="hidden dark:block"
                 alt="AiStarterKit Logo"
                 width={180}
                 height={30}
               />
 
-              <span className="inline-block px-1.5 py-0.5 rounded-lg rounded-bl-none bg-primary-500/90 text-white text-xs font-medium mb-0.5">
-                Demo
-              </span>
             </Link>
           </div>
 

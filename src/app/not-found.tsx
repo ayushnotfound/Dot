@@ -69,14 +69,14 @@ export default function NotFoundPage() {
         <Image
           width={450}
           height={240}
-          src="/images/404.svg"
+          src="/aistarterkit/images/404.svg"
           className="mb-10 block dark:hidden"
           alt=""
         />
         <Image
           width={450}
           height={240}
-          src="/images/404-white.svg"
+          src="/aistarterkit/images/404-white.svg"
           className="mb-10 hidden dark:block"
           alt=""
         />
